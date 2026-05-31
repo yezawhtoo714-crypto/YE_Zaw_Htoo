@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CampPro Membership</title>
+  <link rel="stylesheet" href="membership.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+  <header class="navbar">
+    <div class="nav-left">
+      <div class="logo">⛺ BK</div>
+      <nav class="nav-links">
+        <a href="product.html">Product</a>
+        <a href="content.html">Content</a>
+        <a href="review.html">Reviews</a>
+      </nav>
+    </div>
+
+    <div class="nav-right">
+      <a href="login.html"><button class="btn btn-login">Login</button></a>
+      <a href="login.html"><button class="btn btn-signup">Sign Up</button></a>
+    </div>
+  </header>
+  <header class="hero">
+    <nav>
+      <h2>CampPro</h2>
+      <button class="nav-btn">Join Now</button>
+    </nav>
+
+    <div class="hero-content">
+      <h1>Camping Membership Plans</h1>
+      <p>Get exclusive camping gear discounts, trip guides, and premium outdoor support.</p>
+    </div>
+  </header>
+
+  <section class="plans">
+    <div class="plan">
+      <h3>Basic</h3>
+      <p class="price">$9<span>/month</span></p>
+      <ul>
+        <li>5% gear discount</li>
+        <li>Monthly camping tips</li>
+        <li>Email support</li>
+      </ul>
+      <button onclick="selectPlan('Basic')">Choose Plan</button>
+    </div>
+
+    <div class="plan featured">
+      <span class="badge">Popular</span>
+      <h3>Adventure</h3>
+      <p class="price">$19<span>/month</span></p>
+      <ul>
+        <li>15% gear discount</li>
+        <li>Premium trip guides</li>
+        <li>Priority support</li>
+      </ul>
+      <button onclick="selectPlan('Adventure')">Choose Plan</button>
+    </div>
+
+    <div class="plan">
+      <h3>Explorer</h3>
+      <p class="price">$29<span>/month</span></p>
+      <ul>
+        <li>25% gear discount</li>
+        <li>VIP camping events</li>
+        <li>24/7 support</li>
+      </ul>
+      <button onclick="selectPlan('Explorer')">Choose Plan</button>
+    </div>
+  </section>
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-column">
+        <h3>About</h3>
+        <ul>
+          <li><a href="#">Our Story</a></li>
+          <li><a href="#">Sustainability</a></li>
+          <li><a href="#">Careers</a></li>
+          <li><a href="#">Press Kit</a></li>
+        </ul>
+      </div>
+      <div class="footer-column">
+        <h3>Customer Services</h3>
+        <ul>
+          <li><a href="#">Contact Support</a></li>
+          <li><a href="#">Shipping & Returns</a></li>
+          <li><a href="#">Order Tracking</a></li>
+          <li><a href="#">FAQs</a></li>
+        </ul>
+      </div>
+      <div class="footer-column">
+        <h3>Content</h3>
+        <ul>
+          <li><a href="#">Adventure Blog</a></li>
+          <li><a href="#">Camping Guides</a></li>
+          <li><a href="#">Video Tutorials</a></li>
+          <li><a href="#">Safety Tips</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+  <footer>
+    <p>© 2026 CampGear. All rights reserved.</p>
+  </footer>
+
+  <script src="membership.js"></script>
+</body>
+
+</html>

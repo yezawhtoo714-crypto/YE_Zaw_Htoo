@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Camping Outdoors E-Commerce</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referre/r">
+    <link rel="stylesheet" href="home.css">
+
+</head>
+
+<body>
+
+    <header class="navbar">
+        <div class="nav-left">
+            <div class="logo">⛺ BK</div>
+            <nav class="nav-links">
+                <a href="membership.html">Membership</a>
+                <a href="product.html">Product</a>
+                <a href="content.html">Content</a>
+                <a href="review.html">Reviews</a>
+            </nav>
+        </div>
+
+        <div class="nav-right">
+            <div class="search-container">
+                <span class="search-icon"><i class="fa-solid fa-magnifying-glass"></i></span>
+                <input type="text" id="searchInput" placeholder="Search products...">
+            </div>
+            <button class="cart-btn" id="cartBtn">
+                <a href="cartreview.html"> <i class="fa-solid fa-cart-arrow-down"></i></a><span id="cartCount">0</span>
+            </button>
+            <a href="login.html"><button class="btn btn-login">Login</button></a>
+            <a href="login.html"><button class="btn btn-signup">Sign Up</button></a>
+        </div>
+    </header>
+
+    <section class="hero-banner">
+        <div class="hero-content">
+            <h1>Explore the Great Outdoors</h1>
+            <p>Gear up with our premium collection of camping essentials built for ultimate durability.</p>
+        </div>
+    </section>
+    <h1 class="bt">Best Sale Product</h1>
+    <main class="container">
+        <section class="product-grid">
+
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="Photo/Product3.jpg" alt="Camping Tent">
+                </div>
+                <div class="product-best">
+                    <h3>Tent</h3>
+                    <p class="price">$149.99</p>
+                    <button class="add-to-cart-btn"
+                    data-id="1"
+                    data-name="Tent"
+                    data-price="149.99"
+                    data-image="Photo/Product3.jpg">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="Photo/Proudut-2.jpg" alt="Sleeping Bag">
+                </div>
+                <div class="product-best">
+                    <h3>Sleeping Bag</h3>
+                    <p class="price">$120.7</p>
+                    <button class="add-to-cart-btn"
+                    data-id="2"
+                    data-name="Sleeping Bag"
+                    data-price="120.7"
+                    data-image="Photo/Proudut-2.jpg">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="Photo/Product4.webp" alt="Hiking & Backpacking Pack">
+                </div>
+                <div class="product-best">
+                    <h3>Flashlight</h3>
+                    <p class="price">$45.6</p>
+                    <button class="add-to-cart-btn"
+                    data-id="3"
+                    data-name="Flashlight"
+                    data-price="45.6"
+                    data-image="Photo/Product4.webp">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="Photo/Product5.png" alt="Floating Chair">
+                </div>
+                <div class="product-best">
+                    <h3>Floating Chair</h3>
+                    <p class="price">$230..6</p>
+                    <button class="add-to-cart-btn"
+                    data-id="4"
+                    data-name="Floating Chair"
+                    data-price="230.6"
+                    data-image="Photo/Product5.png">Add to Cart</button>
+                </div>
+            </div>
+        </section>
+    </main>
+    <h1 class="bt">Promation Product</h1>
+    <main class="container">
+        <section class="product-grid">
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="Photo/Product6.webp" alt="Rechargeable LED Lantern">
+                </div>
+                <div class="product-info">
+                    <h3>Sleeping Pad</h3>
+                    <p class="price">$120.4</p>
+                    <span class="promo-price">
+                        $50.9
+                    </span>
+                    <button class="add-to-cart-btn" 
+                    data-id="5" 
+                    data-name="Sleeping Pad" 
+                    data-price="50.9" 
+                    data-image="Photo/Product6.webp">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="Photo/Product7.webp" alt="Stainless Steel Camping Cookware Set">
+                </div>
+                <div class="product-info">
+                    <h3>Binocular</h3>
+                    <p class="price">$100</p>
+                    <span class="promo-price">
+                        $30.9
+                    </span>
+                    <button class="add-to-cart-btn"
+                    data-id="6" 
+                    data-name="Binocular" 
+                    data-price="30.9" 
+                    data-image="Photo/Product7.webp">Add to Cart</button> 
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="Photo/Product8.webp" alt="Cooler">
+                </div>
+                <div class="product-info">
+                    <h3>Cooler</h3>
+                    <p class="price">$140.3</p>
+                    <span class="promo-price">
+                        $70.8
+                    </span>
+                    <button class="add-to-cart-btn"
+                    data-id="7" 
+                    data-name="Cooler" 
+                    data-price="70.8" 
+                    data-image="Photo/Product8.webp">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="Photo/Product9.png" alt="Protable Stove">
+                </div>
+                <div class="product-info">
+                    <h3>Protable Stove</h3>
+                    <p class="price">$200.4</p>
+                    <span class="promo-price">
+                        $120.4
+                    </span>
+                    <button class="add-to-cart-btn" 
+                    data-id="8" 
+                    data-name="Protable" 
+                    data-price="120.4" 
+                    data-image="Photo/Product9.png">Add to Cart</button>
+
+                </div>
+            </div>
+
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-column">
+                <h3>About</h3>
+                <ul>
+                    <li><a href="#">Our Story</a></li>
+                    <li><a href="#">Sustainability</a></li>
+                    <li><a href="#">Careers</a></li>
+                    <li><a href="#">Press Kit</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h3>Customer Services</h3>
+                <ul>
+                    <li><a href="#">Contact Support</a></li>
+                    <li><a href="#">Shipping & Returns</a></li>
+                    <li><a href="#">Order Tracking</a></li>
+                    <li><a href="#">FAQs</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h3>Content</h3>
+                <ul>
+                    <li><a href="#">Adventure Blog</a></li>
+                    <li><a href="#">Camping Guides</a></li>
+                    <li><a href="#">Video Tutorials</a></li>
+                    <li><a href="#">Safety Tips</a></li>
+                </ul>
+            </div>
+        </div>
+    </footer>
+    <footer>
+        <p>© 2026 CampGear. All rights reserved.</p>
+    </footer>
+
+
+    <script src="home.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Camping Gear Reviews</title>
+  <link rel="stylesheet" href="review.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referre/r" >
+</head>
+<body>
+        <header class="navbar">
+        <div class="nav-left">
+            <div class="logo">⛺ BK</div>
+            <nav class="nav-links">
+                <a href="membership.html">Membership</a>
+                <a href="product.html">Product</a>
+                <a href="content.html">Content</a>
+            </nav>
+        </div>
+
+        <div class="nav-right">
+            <a href="login.html"><button class="btn btn-login">Login</button></a>
+            <a href="login.html"><button class="btn btn-signup">Sign Up</button></a>
+        </div>
+    </header>
+
+
+  <section class="review-section">
+    <div class="header">
+      <h1>Camping Gear Reviews</h1>
+      <p>Why Choose Our Camping Products?</p>
+    </div>
+
+    <div class="summary">
+      <h2>4.8</h2>
+      <div class="stars">★★★★★</div>
+      <p>Based on 248 reviews</p>
+    </div>
+
+    <div class="review-form">
+      <h3>Write a Review</h3>
+      <input type="text" id="name" placeholder="Your name" />
+      <select id="rating">
+        <option value="5">★★★★★ 5</option>
+        <option value="4">★★★★☆ 4</option>
+        <option value="3">★★★☆☆ 3</option>
+        <option value="2">★★☆☆☆ 2</option>
+        <option value="1">★☆☆☆☆ 1</option>
+      </select>
+      <textarea id="comment" placeholder="Share your experience..."></textarea>
+      <button onclick="addReview()">Submit Review</button>
+    </div>
+
+    <div class="reviews" id="reviews">
+      <div class="review-card">
+        <h4>Min Thu</h4>
+        <div class="stars">★★★★★</div>
+        <p>The tent quality is amazing. Easy to set up and very strong in rain.</p>
+      </div>
+
+      <div class="review-card">
+        <h4>Su Myat</h4>
+        <div class="stars">★★★★☆</div>
+        <p>Good sleeping bag and lightweight. Perfect for mountain trips.</p>
+      </div>
+
+      <div class="review-card">
+        <h4>Aung Ko</h4>
+        <div class="stars">★★★★★</div>
+        <p>Excellent camping stove. Compact, safe, and very useful.</p>
+      </div>
+    </div>
+  </section>
+
+  <script src="review.js"></script>
+      <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-column">
+                <h3>About</h3>
+                <ul>
+                    <li><a href="#">Our Story</a></li>
+                    <li><a href="#">Sustainability</a></li>
+                    <li><a href="#">Careers</a></li>
+                    <li><a href="#">Press Kit</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h3>Customer Services</h3>
+                <ul>
+                    <li><a href="#">Contact Support</a></li>
+                    <li><a href="#">Shipping & Returns</a></li>
+                    <li><a href="#">Order Tracking</a></li>
+                    <li><a href="#">FAQs</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h3>Content</h3>
+                <ul>
+                    <li><a href="#">Adventure Blog</a></li>
+                    <li><a href="#">Camping Guides</a></li>
+                    <li><a href="#">Video Tutorials</a></li>
+                    <li><a href="#">Safety Tips</a></li>
+                </ul>
+            </div>
+        </div>
+    </footer>
+    <footer>
+    <p>© 2026 CampGear. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
